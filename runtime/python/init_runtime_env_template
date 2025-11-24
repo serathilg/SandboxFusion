@@ -1,0 +1,4 @@
+# just drop whatever conda/mamba init is in your .bashrc in here
+
+
+# finally whatever way you would activate the sandbox runtime env

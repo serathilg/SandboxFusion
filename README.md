@@ -109,6 +109,11 @@ For example, if you want to support execution of python code, you should install
 cd runtime/python
 bash install-python-runtime.sh
 ```
+
+Importantly, the python vitrual environment needs the init_runtime_env script defined in `runtime/python`. Some examples and a template are given. Make sure to copy or `ln -s` one of the examples to `runtime/python/init_runtime_env` or write it from scratch
+```
+cp runtime/python/init_runtime_env_template runtime/python/init_runtime_env
+```
 ### Dev & Test
 
 Refer to installation section for the setup of development environment.

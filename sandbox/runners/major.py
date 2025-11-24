@@ -33,7 +33,8 @@ config = RunConfig.get_instance_sync()
 
 @cache
 def get_python_rt_env(env_name: str):
-    r = subprocess.run(f'bash -c "source {find_conda_root()}/bin/activate {env_name} && which python"',
+    env_act_path = os.path.abspath(os.path.join(__file__, '../../../runtime/python/init_runtime_env'))
+    r = subprocess.run(f'bash -c "source {env_act_path} && which python"',
                        capture_output=True,
                        text=True,
                        check=True,
